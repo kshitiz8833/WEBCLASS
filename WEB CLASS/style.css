@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #ddd;
+    padding: 20px; /* unified padding */
+}
+
+.menu a {
+    padding: 10px 20px; /* unified padding */
+    background: white;
+    border: 2px solid black; /* same border thickness as images */
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Top images */
+.top-img-right, .small-img {
+    border: 2px solid black; /* same border for all images */
+    margin: 20px; /* same margin */
+}
+
+.top-img {
+    width: 250px; /* adjust as needed */
+    border: 2px solid black;
+    margin: 20px;
+}
+
+
+.top-img-right {
+    width: 300px;
+    position: absolute;
+    top: 83px;  /* aligned with margins */
+    right: 2px;
+    cursor: pointer;
+}
+
+.small-img {
+    width: 40px;
+}
+
+/* Content boxes */
+.content, .bottom-box, .column {
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid black; /* unified border */
+}
+
+/* Columns layout */
+.column {
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 5px;
+}
+
+/* Buttons and links */
+.back-btn, .scroll-link {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 20px; /* same padding */
+    border: 2px solid black;
+    text-decoration: none;
+    cursor: pointer;
+    background: #ccc;
+    font-size: 16px;
+}
+
+/* Specific bottom box */
+.bottom-box {
+    margin-top: 200px; /* if you still want extra spacing from top */
+}
+
+@media screen and (max-width: 500px){
+    body{
+        background:red;
+    }
+}
